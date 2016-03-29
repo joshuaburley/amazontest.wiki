@@ -29,5 +29,6 @@ Here are the steps I took today:
 * Imported my "amazontest" project
 * Created a Java project in order to verify I had Java installed (this was kind of a dry run using Java again)
 * Installed the Java SDK (jdk-8u77-macosx-x64) (this was missing from my computer)
-* Finished creating the Java Project (HelloWorld) in IntelliJ IDEA
-* 
+* Finished creating the Java Project (HelloWorld) in IntelliJ IDEA ([very helpful post](https://www.jetbrains.com/help/idea/2016.1/creating-and-running-your-first-java-application.html) on the JetBrains website)
+* Closed the HelloWorld Java project in IDEA
+* Searched for a blog article for creating a Java MVC automation test framework
