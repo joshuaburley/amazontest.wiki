@@ -22,11 +22,12 @@ Here are the steps I took today:
 * Found that my name/email was not recognized by GitHub for the content I was uploading
 * Changed this in my local config
 * Removed and recreated the GitHub "amazontest" repository
-* Due to the extra RTF markup in my git_help file, I installed TextMate as a sytnax sensative text editor
-* Encournted issues with being able to load existing files. I didn't want to debug the issue, I uninstalled it in favor of installing an IDE
+* Due to the extra RTF markup in my git_help file, I installed TextMate as a syntax sensatitive text editor
+* Encountered issues with being able to load existing files. I didn't want to debug the issue, I uninstalled it in favor of installing an IDE
 * Installed IntelliJ IDEA Community Edition (I used the commercial version at my prior company)
 * Accepted most of the default configuration settings
 * Imported my "amazontest" project
 * Created a Java project in order to verify I had Java installed (this was kind of a dry run using Java again)
 * Installed the Java SDK (jdk-8u77-macosx-x64) (this was missing from my computer)
+* Finished creating the Java Project (HelloWorld) in IntelliJ IDEA
 * 
