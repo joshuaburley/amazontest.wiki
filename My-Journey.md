@@ -12,9 +12,16 @@ Here are the steps I took today:
 * Created a KanbanFlow project, created tasks, and started charting my time using the Pomodoro technique
 * Created a Mindmap Test Plan of the high-level Amazon navigation UI features (e.g. www.amazon.com)
 * Updated my profile information in GitHub
-* Added the "amazontest" repository
-*ddd
-* Installed IDEA InteliJ, accepted most of the default configuration settings
+* Added the "amazontest" repository (joshuaburley/amazontest)
+* Created a Readme.md file in GitHub
+* On my local computer, I pulled down the repository into a local branch
+* Created a git_help.txt file (updated name) in a docs folder
+* Spent a little time understanding how git worked (I was familiar with this from my last company)
+* Added/committed the changes I made and uploaded them to my GitHub amazontest repository
+* Checked the files on GitHub
+* ,,,
+* Installed TextMate, but the editor could not load existing files. I didn't want to debug the issue, I uninstalled it in favor of installing an IDE.
+* Installed IntelliJ IDEA Community Edition, accepted most of the default configuration settings
 * Imported my "amazontest" project
 * Created a Java project in order to verify I had Java installed (this was kind of a dry run using Java again)
 * Installed the Java SDK (jdk-8u77-macosx-x64)
