@@ -2,7 +2,7 @@
 
 Author: Joshua Burley
 
-You find a few of things on this wiki:
+You will find a few things on this wiki:
 
 1. A brief Project Plan explaining the scope and purpose of this project
 
