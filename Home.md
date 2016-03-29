@@ -1,4 +1,4 @@
-# Welcome to the "amazontest" wiki by Joshua Burley!
+## Welcome to the "amazontest" wiki by Joshua Burley!
 
 You find a few of things on this wiki:
 
