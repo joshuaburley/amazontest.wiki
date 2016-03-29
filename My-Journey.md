@@ -19,10 +19,14 @@ Here are the steps I took today:
 * Spent a little time understanding how git worked (I was familiar with this from my last company)
 * Added/committed the changes I made and uploaded them to my GitHub amazontest repository
 * Checked the files on GitHub
-* ,,,
-* Installed TextMate, but the editor could not load existing files. I didn't want to debug the issue, I uninstalled it in favor of installing an IDE.
-* Installed IntelliJ IDEA Community Edition, accepted most of the default configuration settings
+* Found that my name/email was not recognized by GitHub for the content I was uploading
+* Changed this in my local config
+* Removed and recreated the GitHub "amazontest" repository
+* Due to the extra RTF markup in my git_help file, I installed TextMate as a sytnax sensative text editor
+* Encournted issues with being able to load existing files. I didn't want to debug the issue, I uninstalled it in favor of installing an IDE
+* Installed IntelliJ IDEA Community Edition (I used the commercial version at my prior company)
+* Accepted most of the default configuration settings
 * Imported my "amazontest" project
 * Created a Java project in order to verify I had Java installed (this was kind of a dry run using Java again)
-* Installed the Java SDK (jdk-8u77-macosx-x64)
-
+* Installed the Java SDK (jdk-8u77-macosx-x64) (this was missing from my computer)
+* 
