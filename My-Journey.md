@@ -2,6 +2,29 @@
 
 This is my journey in creating this Automated Test Framework for www.amazon.com. Enjoy!
 
+### 2016-03-31
+
+I found and read an interesting article about Automation Testing done right. Here's the link and my notes.
+
+Links:
+2013 Website: [Mehdi Khalili Website Blog](http://www.mehdi-khalili.com/presentations/automated-ui-testing-done-right-at-dddsydney/)
+2013 Blog Entry: [Maintainable Automated UI Tests](http://code.tutsplus.com/articles/maintainable-automated-ui-tests--net-35089) 
+2012 Video: [Mehdi Khalili: ‘Automated UI Testing Done Right with Selenium’](http://tv.ssw.com/3444/ddd-sydney-2012-mehdi-khalili-automated-ui-testing-done-right)
+
+I listed to the video talk, but read the blog entry, my notes are from both.
+
+* Test code is code and you have to care about it
+* Problems: Duplicated logic and duplicated selectors
+* Three steps: 
+  #. Dry (do not repeat yourself) your tests using Page Opjects (one page per page object) 
+  #. dd
+  #. dd 
+* Apply the Single Responsibility Principle to your code
+* Don't make it procedural
+* Magic strings = broken tests
+* 
+
+
 ### 2016-03-29
 
 I wanted to create a automated test suite using selenium for quite some time. Today, I started.
