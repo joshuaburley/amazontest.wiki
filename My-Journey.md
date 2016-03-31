@@ -27,10 +27,40 @@ I listed to the video talk, but read the blog entry, my notes are from both.
     * a checkbox on the page becomes a bool property on the Page Object
     * Any action on the page becomes a method on the Page Object ...and you will get another Page Object as the return value of the method
   1. Use Page Components (compose your Page Objects into smaller pieces)
-  1. dd 
-* Apply the Single Responsibility Principle to your code
-
-
+    * do not write BIG and COMPLEX page objects, use Page Components to break down your Page Objects
+    * use Page Components for menus, panels, rows in grids, modal pop-ups
+  1. Strongly typed Page Object
+    * Use view models in your code
+    * Use view models in your tests
+  1. Tests are Living Documentation (unofficial step 4)
+    * write your UI tests based on acceptance criteria
+    * use a BDD framework to implement your acceptance criteria (making it living documentation)
+    * use the test results as a progress report (support for manual testing so they do not test what you tested)
+* Apply the Single Responsibility Principle to your code (in steps 1-3!)
+* Some tips!
+  1. Do not use Thread.Sleep
+    * use implicit waits to wait just a little longer
+    * use explicit waits to wait longer for specific elements to load
+    * use Javascript to wait for a AJAX call to finish
+  1. choose the right selectors
+    * do not be fuzzy with your selectors
+    * do not rely on the structure of your page
+    * do not rely on the surrounding elements
+    * be explicit in your code... add id on your elements to support your tests
+    * target your elements directly (when possible)
+  1. only one test per action
+    * only one test per workflow test
+    * do one test per page/action then do one test for entire flow
+    * do NOT setup your required state through UI, instead setup your data through code and navigate to the page under test directly and use strongly typed actions for that
+  1. design by interface (when you need it)
+    * create interface for your Page Objects and use the interface in your test scripts
+    * use one test script for all page variations
+  1. apply YAGNI (You're not going to need it) - only code what you need (extreme programming principle)
+  1. run and maintain your tests
+    * run test frequently
+    * fix test right away when broken
+    * tests you do not run = broken tests
+    * tests you do not fix = ignored tests
 
 ### 2016-03-29
 
