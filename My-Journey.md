@@ -15,20 +15,20 @@ Links:
 
 I listed to the video talk, but read the blog entry, my notes are from both.
 
-* Test code is code and you have to care about it
-* Problems: Duplicated logic and duplicated selectors
+* Test code is code and you have to care about your tests as much as you care about your code
+* Common mistakes:
+1. Duplicated logic
+1. Duplicated selectors
+1. Don't make it procedural
+1. Magic strings = broken tests
+ 
 * Three steps: 
-
-  #. Dry (do not repeat yourself) your tests using Page Opjects (one page per page object) 
-
-  #. dd
-
-  #. dd 
+  1. Dry (do not repeat yourself) your tests using Page Opjects (one page per page object) 
+  1. dd
+  1. dd 
 
 * Apply the Single Responsibility Principle to your code
-* Don't make it procedural
-* Magic strings = broken tests
-* 
+
 
 
 ### 2016-03-29
