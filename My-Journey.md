@@ -7,11 +7,9 @@ This is my journey in creating this Automated Test Framework for www.amazon.com.
 I found and read an interesting article about Automation Testing done right. Here's the link and my notes.
 
 Links:
-2013 Website (with slides): [Mehdi Khalili Website Blog](http://www.mehdi-khalili.com/presentations/automated-ui-testing-done-right-at-dddsydney/)
-
-2013 Blog Entry: [Maintainable Automated UI Tests](http://code.tutsplus.com/articles/maintainable-automated-ui-tests--net-35089) 
-
-2012 Video: [Mehdi Khalili: ‘Automated UI Testing Done Right with Selenium’](http://tv.ssw.com/3444/ddd-sydney-2012-mehdi-khalili-automated-ui-testing-done-right)
+* 2013 Website (with slides): [Mehdi Khalili Website Blog](http://www.mehdi-khalili.com/presentations/automated-ui-testing-done-right-at-dddsydney/)
+* 2013 Blog Entry: [Maintainable Automated UI Tests](http://code.tutsplus.com/articles/maintainable-automated-ui-tests--net-35089) 
+* 2012 Video: [Mehdi Khalili: ‘Automated UI Testing Done Right with Selenium’](http://tv.ssw.com/3444/ddd-sydney-2012-mehdi-khalili-automated-ui-testing-done-right)
 
 I listed to the video talk, but read the blog entry, my notes are from both.
 
@@ -23,7 +21,12 @@ I listed to the video talk, but read the blog entry, my notes are from both.
   1. Magic strings = broken tests
 * Three steps: 
   1. Dry (do not repeat yourself) your tests using Page Objects (one page per page object) 
-  1. dd
+    * one Page Object per page under test
+    * a link on the page becomes a method on the Page Object; clicking the link calls a method on the Page Object
+    * a text box on the page becomes a string property on the Page Object; filling a text box on the page turns into setting a string property on the Page Object
+    * a checkbox on the page becomes a bool property on the Page Object
+    * Any action on the page becomes a method on the Page Object ...and you will get another Page Object as the return value of the method
+  1. Use Page Components (compose your Page Objects into smaller pieces)
   1. dd 
 * Apply the Single Responsibility Principle to your code
 
