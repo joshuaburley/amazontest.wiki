@@ -7,7 +7,7 @@ This is my journey in creating this Automated Test Framework for www.amazon.com.
 I found and read an interesting article about Automation Testing done right. Here's the link and my notes.
 
 Links:
-2013 Website: [Mehdi Khalili Website Blog](http://www.mehdi-khalili.com/presentations/automated-ui-testing-done-right-at-dddsydney/)
+2013 Website (with slides): [Mehdi Khalili Website Blog](http://www.mehdi-khalili.com/presentations/automated-ui-testing-done-right-at-dddsydney/)
 
 2013 Blog Entry: [Maintainable Automated UI Tests](http://code.tutsplus.com/articles/maintainable-automated-ui-tests--net-35089) 
 
@@ -17,16 +17,14 @@ I listed to the video talk, but read the blog entry, my notes are from both.
 
 * Test code is code and you have to care about your tests as much as you care about your code
 * Common mistakes:
-1. Duplicated logic
-1. Duplicated selectors
-1. Don't make it procedural
-1. Magic strings = broken tests
- 
+  1. Duplicated logic
+  1. Duplicated selectors
+  1. Making the code procedural
+  1. Magic strings = broken tests
 * Three steps: 
-  1. Dry (do not repeat yourself) your tests using Page Opjects (one page per page object) 
+  1. Dry (do not repeat yourself) your tests using Page Objects (one page per page object) 
   1. dd
   1. dd 
-
 * Apply the Single Responsibility Principle to your code
 
 
