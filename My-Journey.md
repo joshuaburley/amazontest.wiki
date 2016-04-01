@@ -68,7 +68,7 @@ I listened to the video talk and reviewed the blog/slides. Notes from the slides
 
 Link: [Acceptance Test Driven Development of an MVC web application using SpecFlow and Selenium WebDriver](http://www.radicalgeek.co.uk/Post/14/acceptance-test-driven-development-of-an-mvc-web-application-using-specflow-and-selenium-webdriver#sthash.LXxheS9k.dpuf)
 
-Started to review this article as it seemed to outline a BDD/TDD approach, but the author uses the .NET tech stack. This is fine, but I am using Java/NGTest and wanted to create my MVC from scratch. I captured a couple of good notes before moving onto the next article.
+Started to review this article as it seemed to outline a BDD/TDD approach, but the author uses the .NET tech stack. This is fine, but I am using Java/TestNG and wanted to create my MVC from scratch. I captured a couple of good notes before moving onto the next article.
 
 1. Good explanation of the Gherkin terms... 
   # "And for a developer it is easy to test as each statement fits nicely in to the well-known arrange, act, assert paradigm. So “Given” represents the state before the test. “When” represents the action we want to take and “Then” is where we validate the expected state after the test."
@@ -83,6 +83,13 @@ Started to review this article as it seemed to outline a BDD/TDD approach, but t
     1. Integration points (DB calls, Service calls, and use of 3rd Party APIs)
     1. Anything else you customize Your business logic
     1. Don’t put your business logic in the controllers, put it in a separate layer, and unit test it there. And use models as data objects, and map them to ViewModels before rendering them."
+
+#### Selenium Automation Framework Example - Selenium Easy Website
+
+Link: [Selenium Automation Framework Example](http://www.seleniumeasy.com/selenium-tutorials/selenium-automation-framework-example)
+
+This article will provide a framework for setting up my environment.
+
 
 ### 2016-03-29
 
