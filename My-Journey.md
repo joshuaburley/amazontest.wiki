@@ -64,6 +64,28 @@ I listened to the video talk and reviewed the blog/slides. Notes from the slides
     * tests you do not run = broken tests
     * tests you do not fix = ignored tests
 
+#### Acceptance Test Driven Development of an MVC web application using SpecFlow and Selenium WebDriver - Radical Geek
+
+Link: [Acceptance Test Driven Development of an MVC web application using SpecFlow and Selenium WebDriver](http://www.radicalgeek.co.uk/Post/14/acceptance-test-driven-development-of-an-mvc-web-application-using-specflow-and-selenium-webdriver#sthash.LXxheS9k.dpuf)
+
+This article provided a good description of using BDD/TDD in developing tests. My notes are below.
+
+1. Good explanation of the Gherkin terms... 
+  # "And for a developer it is easy to test as each statement fits nicely in to the well-known arrange, act, assert paradigm. So “Given” represents the state before the test. “When” represents the action we want to take and “Then” is where we validate the expected state after the test."
+1. From the unit test level, the author thought the following was important:
+  * "The important things to test in a MVC application are:
+    1. Custom Validators
+    1. Custom Model binders
+    1. Custom View Engines
+    1. Custom Attributes
+    1. Custom Routes
+    1. Controller Logic (that the correct view is returned under the correct conditions)
+    1. Integration points (DB calls, Service calls, and use of 3rd Party APIs)
+    1. Anything else you customize Your business logic
+    1. Don’t put your business logic in the controllers, put it in a separate layer, and unit test it there. And use models as data objects, and map them to ViewModels before rendering them."
+
+As this article gets pretty deep in the .NET language, I decided to find a Java/NGTest example since that is the type of framework I am building.
+
 ### 2016-03-29
 
 I wanted to create a automated test suite using selenium for quite some time. Today, I started.
