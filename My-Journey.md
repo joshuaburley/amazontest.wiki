@@ -4,14 +4,16 @@ This is my journey in creating this Automated Test Framework for www.amazon.com.
 
 ### 2016-03-31
 
-I found and read an interesting article about Automation Testing done right. Here's the link and my notes.
+Today, I reviewed information on how to create a good testing framework and started on my Test Automation diagram. Reviewed the following Automation Testing articles:
+
+#### Automated UI Testing Done Right - Mehdi Khalili
 
 Links:
 * 2013 Website (with slides): [Mehdi Khalili Website Blog](http://www.mehdi-khalili.com/presentations/automated-ui-testing-done-right-at-dddsydney/)
 * 2013 Blog Entry: [Maintainable Automated UI Tests](http://code.tutsplus.com/articles/maintainable-automated-ui-tests--net-35089) 
 * 2012 Video: [Mehdi Khalili: ‘Automated UI Testing Done Right with Selenium’](http://tv.ssw.com/3444/ddd-sydney-2012-mehdi-khalili-automated-ui-testing-done-right)
 
-I listed to the video talk, but read the blog entry, my notes are from both.
+I listened to the video talk and reviewed the blog/slides. Notes from the slides are below.
 
 * Test code is code and you have to care about your tests as much as you care about your code
 * Common mistakes:
